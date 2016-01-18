@@ -24,12 +24,12 @@ Code 204
 
 **Response example**
    
-{
-  "low_resolution_url": "https://scontent.cdninstagram.com/hphotos-xpa1/t51.2885-15/s320x320/e35/12558271_1011850325524129_642408832_n.jpg",
-  "standard_resolution_url": "https://scontent.cdninstagram.com/hphotos-xpa1/t51.2885-15/s640x640/sh0.08/e35/12558271_1011850325524129_642408832_n.jpg",
-  "link_instagram": "https://www.instagram.com/p/BAligEezOq8/",
-  "random_tag": "nordicwalkingwa"
-}
+`{`
+  `"low_resolution_url": "https://scontent.cdninstagram.com/hphotos-xpa1/t51.2885-15/s320x320/e35/12558271_1011850325524129_642408832_n.jpg",`
+  `"standard_resolution_url": "https://scontent.cdninstagram.com/hphotos-xpa1/t51.2885-15/s640x640/sh0.08/e35/12558271_1011850325524129_642408832_n.jpg",`
+  `"link_instagram": "https://www.instagram.com/p/BAligEezOq8/",`
+  `"random_tag": "nordicwalkingwa"`
+`}`
  
 
 ### GET/Adapter/getQuote
@@ -50,10 +50,10 @@ Code 204
 
 **Response example**
 
-{
-  "id": 1719,
-  "author": "Jonathan Ive",
-  "permalink": "http://quotesondesign.com/?p=1719",
-  "quote": "The word design is everything and nothing. The design and the product itself are inseparable."
-}
+`{`
+  `"id": 1719,`
+  `"author": "Jonathan Ive",`
+  `"permalink": "http://quotesondesign.com/?p=1719",`
+  `"quote": "The word design is everything and nothing. The design and the product itself are inseparable."`
+`}`
   
